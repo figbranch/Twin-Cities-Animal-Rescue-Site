@@ -32,7 +32,7 @@
 
             <p>Fields marked with an asterisk (*) are required.</p>
 
-            <form action="contact.html" method="post">
+            <form id="interestForm" action="contact.html" method="post" novalidate>
 
                 <fieldset>
                     <legend>Contact Information</legend>
@@ -41,12 +41,14 @@
                         <label for="name">Full Name *</label><br>
                         <input type="text" id="name" name="name"
                                autocomplete="name" required>
+                        <span id="nameError" class="error"></span>
                     </p>
 
                     <p>
                         <label for="email">Email Address *</label><br>
                         <input type="email" id="email" name="email"
                                autocomplete="email" required>
+                        <span id="emailError" class="error"></span>
                     </p>
                 </fieldset>
 
@@ -124,6 +126,6 @@
         <p>&copy; 2026 Twin Cities Animal Rescue.</p>
         <p>Serving the Minneapolis and Saint Paul communities.</p>
     </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>

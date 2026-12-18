@@ -106,6 +106,13 @@ footer {
     padding: 16px;
 }
 
+.error {
+    display: block;
+    color: #263331;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
 @media (min-width: 768px) {
     header {
         flex-direction: row;
